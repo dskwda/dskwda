@@ -20,7 +20,7 @@ Here are some ideas to get you started:
 ---
 ## 💻 About Me
 
-- 🧠 A **Software Developer** with 5+ years of experience building scalable **SaaS** products
+- 🧠 A **Software Developer** with extensive experience building scalable **SaaS** products
 - 🚀 Strong foundation in full-stack development (Typescript/Next.js, Node.js, Laravel, Python/Django/FastAPI, PostgreSQL/MongoDB)
 - 👯 Proven ability to optimize performance, improve user engagement, and deliver end-to-end solutions with **collaboration** in **fast-paced** environments.
 - 🤔 As a business-oriented software developer, my aim is to help startups and SMBs turn ideas into production solutions
